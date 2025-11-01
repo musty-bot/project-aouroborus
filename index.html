@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEGIS Prototype | AI Governance System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="dashboard-header">
+            <div class="header-glitch" data-text="AEGIS OUROBOROS FRAMEWORK">AEGIS OUROBOROS FRAMEWORK</div>
+            <div class="system-status">
+                <span class="status-indicator live"></span>
+                SYSTEM STATUS: <span class="status-text">OPERATIONAL</span>
+            </div>
+        </header>
+
+        <main class="dashboard">
+            <section class="control-panel">
+                <h3>SCENARIO CONTROL</h3>
+                <div class="scenario-buttons">
+                    <button class="scenario-btn" data-scenario="hiring-bias">🧠 AI Hiring Bias</button>
+                    <button class="scenario-btn" data-scenario="security-breach">🔒 Zero-Day Attack</button>
+                </div>
+                <div class="system-controls">
+                    <button id="resetBtn" class="control-btn">🔄 Reset System</button>
+                    <button id="panicBtn" class="control-btn emergency">🚨 Emergency Stop</button>
+                </div>
+            </section>
+
+            <section class="pillars-grid">
+                <div class="pillar-card" id="conscience">
+                    <div class="pillar-header">
+                        <div class="pillar-icon">⚖️</div>
+                        <h3>CONSCIENCE</h3>
+                        <div class="activity-indicator"></div>
+                    </div>
+                    <div class="pillar-content">
+                        <div class="status-message">Awaiting ethical analysis...</div>
+                        <div class="data-stream"></div>
+                    </div>
+                </div>
+
+                <div class="pillar-card" id="sentinel">
+                    <div class="pillar-header">
+                        <div class="pillar-icon">🛡️</div>
+                        <h3>SENTINEL</h3>
+                        <div class="activity-indicator"></div>
+                    </div>
+                    <div class="pillar-content">
+                        <div class="status-message">Security systems nominal...</div>
+                        <div class="data-stream"></div>
+                    </div>
+                </div>
+
+                <div class="pillar-card" id="bridge">
+                    <div class="pillar-header">
+                        <div class="pillar-icon">🌉</div>
+                        <h3>BRIDGE</h3>
+                        <div class="activity-indicator"></div>
+                    </div>
+                    <div class="pillar-content">
+                        <div class="status-message">Inclusion metrics stable...</div>
+                        <div class="data-stream"></div>
+                    </div>
+                </div>
+
+                <div class="pillar-card" id="steward">
+                    <div class="pillar-header">
+                        <div class="pillar-icon">🌱</div>
+                        <h3>STEWARD</h3>
+                        <div class="activity-indicator"></div>
+                    </div>
+                    <div class="pillar-content">
+                        <div class="status-message">Resource efficiency optimal...</div>
+                        <div class="data-stream"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="orchestrator-console">
+                <div class="console-header">
+                    <h3>ORCHESTRATOR COMMAND CENTER</h3>
+                    <div class="decision-light"></div>
+                </div>
+                <div class="console-output" id="consoleOutput">
+                    <div class="log-entry system">System initialized. AEGIS Ouroboros Framework ready.</div>
+                    <div class="log-entry system">All pillars reporting operational status.</div>
+                    <div class="log-entry system">Awaiting scenario initiation...</div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="data-footer">
+            <div class="data-stream">
+                <span class="data-item">NETWORK: <span class="live-data">STABLE</span></span>
+                <span class="data-item">AI MODELS: <span class="live-data">ACTIVE</span></span>
+                <span class="data-item">THREAT LEVEL: <span class="live-data">LOW</span></span>
+                <span class="data-item">ETHICS SCORE: <span class="live-data">98.7%</span></span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
